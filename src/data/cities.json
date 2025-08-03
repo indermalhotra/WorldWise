@@ -1,0 +1,76 @@
+{
+  "cities": [
+    {
+      "cityName": "Lisbon",
+      "country": "Portugal",
+      "emoji": "🇵🇹",
+      "date": "2027-10-31T15:59:59.138Z",
+      "notes": "My favorite city so far!",
+      "position": {
+        "lat": 38.727881642324164,
+        "lng": -9.140900099907554
+      },
+      "id": "73930385"
+    },
+    {
+      "cityName": "Madrid",
+      "country": "Spain",
+      "emoji": "🇪🇸",
+      "date": "2027-07-15T08:22:53.976Z",
+      "notes": "Mast hai yaar 😁",
+      "position": {
+        "lat": 40.46635901755316,
+        "lng": -3.7133789062500004
+      },
+      "id": "17806751"
+    },
+    {
+      "cityName": "Berlin",
+      "country": "Germany",
+      "emoji": "🇩🇪",
+      "date": "2027-02-12T09:24:11.863Z",
+      "notes": "Amazing 😃",
+      "position": {
+        "lat": 52.53586782505711,
+        "lng": 13.376933665713324
+      },
+      "id": "98443197"
+    },
+    {
+      "id": "f145",
+      "cityName": "Madi",
+      "country": "Nepal",
+      "emoji": "🇵🇹",
+      "date": "2025-07-27T12:05:00.716Z",
+      "notes": "yuyy",
+      "position": {
+        "lat": "28.38173504322311",
+        "lng": "84.06738281250001"
+      }
+    },
+    {
+      "id": "ca88",
+      "cityName": "Junagadh",
+      "country": "India",
+      "emoji": "🇵🇹",
+      "date": "2025-07-27T12:05:00.716Z",
+      "notes": "yyy",
+      "position": {
+        "lat": "21.514406720030294",
+        "lng": "70.51025390625001"
+      }
+    },
+    {
+      "id": "05c7",
+      "cityName": "Delhi",
+      "country": "India",
+      "emoji": "🇵🇹",
+      "date": "2025-07-27T12:05:00.716Z",
+      "notes": "today",
+      "position": {
+        "lat": "28.555576049185973",
+        "lng": "77.255859375"
+      }
+    }
+  ]
+}
